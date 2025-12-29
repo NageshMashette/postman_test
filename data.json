@@ -1,0 +1,7 @@
+{
+  "name": "Nagesh",
+  "skills": {
+    "programming": ["Python", "SQL"],
+    "ai": ["Machine Learning", "GenAI"]
+  }
+}
